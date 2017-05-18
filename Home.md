@@ -1,4 +1,4 @@
-#  CYCLOPS HYPER-OPERATIVE MANAGEMENT SYSTEM 
+##   CYCLOPS HYPER-OPERATIVE MANAGEMENT SYSTEM 
 
   - Management Suit for monitoring and control big linux systems like hpc or clusters.
   - Convert Huge, Big and Complicated Systems in easly manage environments.
@@ -16,7 +16,7 @@
               
   - Use Dokuwiki Frontend for web access, include, statistics, documentation, etc.
 
-#  Cyclops License 
+##  Cyclops License 
  
 _CYCLOPS LICENSE_
 _This Suit has serveral program and all of them are free software: _
