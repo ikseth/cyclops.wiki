@@ -7,14 +7,14 @@
   
   - Tested in:
     - Server: 
-              * Redhat/CentOS 6/7
-              * Debian 6/7
-              * Opensuse tumbleweed/Leap
+      * Redhat/CentOS 6/7
+      * Debian 6/7
+      * Opensuse tumbleweed/Leap
     - EndPoint: 
-              * Redhat/CentOS 6/7
-              * Debian 6/7
-              * Opensuse tumbleweed/Leap
-              * SLES 9/10/11
+      * Redhat/CentOS 6/7
+      * Debian 6/7
+      * Opensuse tumbleweed/Leap
+      * SLES 9/10/11
               
   - Use Dokuwiki Frontend for web access, include, statistics, documentation, etc.
 
