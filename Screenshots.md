@@ -1,7 +1,3 @@
 # Screenshots
 
-## Monitor
-
-* [Cyclops Monitoring Dashboard](https://www.facebook.com/cyclopshms/photos/a.122818438292905.1073741828.122299368344812/122818548292894/?type=3&theater)
-
-![Dashboard](https://www.facebook.com/cyclopshms/photos/a.122818438292905.1073741828.122299368344812/122818548292894)
+* [v1.4.1_20170522](https://www.facebook.com/pg/cyclopshms/photos/?tab=album&album_id=122818438292905)
